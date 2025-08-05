@@ -2,3 +2,6 @@
 *.env
 
 langchain
+venv
+requirements.txt
+
